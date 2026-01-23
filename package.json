@@ -22,7 +22,7 @@
   "author": "Matthew Kennedy <m.kennedy@me.com>",
   "dependencies": {
     "@hotwired/stimulus": "^3.2.1",
-    "@hotwired/turbo-rails": "^7.3.0",
+    "@hotwired/turbo-rails": "^8.0.0",
     "@matthewkennedy/gridtable.css": "^1.0.0",
     "@matthewkennedy/json-api-deserializer": "^1.0.0",
     "@matthewkennedy/stimulus-form-state": "^0.1.1",
